@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hey there 🖐️
+
+I'm Norman, a self-proclaimed digital designer and Webflow wizard from Hungary.
+
+Currently extending my knowledge of no-code front-end development to know-code and backend.
+
+I have a bunch of ideas that I would like to build in the future.
 
 <!--
 **normanpal/normanpal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
